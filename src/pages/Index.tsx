@@ -57,7 +57,7 @@ const Index = () => {
         <div className="absolute inset-0 bg-gradient-to-br from-blue-950 via-blue-900 to-blue-800"></div>
         <div className="absolute inset-0">
           <img
-            src="/_images/t/loodgieter.alive.best/o/d14aca0aec486dab/v/orig.webp"
+            src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1920&q=80&fit=crop"
             alt="Professional plumbing work"
             className="w-full h-full object-cover opacity-20"
           />
