@@ -67,7 +67,7 @@
     "@fontsource-variable/inter": "^5.2.8"
   },
   "devDependencies": {
-    "@alive-game/alive-tagger": "0.2.1",
+    "@alivelabs/alive-tagger": "0.3.1",
     "@biomejs/biome": "^2.4.10",
     "@tailwindcss/vite": "^4.2.2",
     "@types/node": "^22.16.5",
